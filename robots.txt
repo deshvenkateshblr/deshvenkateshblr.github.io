@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /kyt/admin/
+Disallow: /kyt/scratch/
+
+Sitemap: https://vividnova.com/sitemap.xml
